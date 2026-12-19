@@ -11,7 +11,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, 'site')
 DOMAIN = 'https://transfercrypto.tech'
 OKX = 'https://www.okx.com/ua/p2p/ads-merchant?publicUserId=b2c4f71cb1'
-TG = 'https://t.me/transfercryptoexchange'
+TG = {'uk': 'https://t.me/transfercryptoua', 'en': 'https://t.me/transfercryptoeng'}
+IG = {'uk': 'https://www.instagram.com/transfercryptoua/', 'en': 'https://www.instagram.com/transfercryptoeng/'}
 GH = 'https://github.com/tiweenn'
 LI = 'https://www.linkedin.com/in/viktor-horopakha'
 UPDATED = {'en': '7 Dec 2026', 'uk': '07.12.2026'}
@@ -223,7 +224,7 @@ def home(lang):
 <section id="contact" class="section"><div class="wrap"><div class="contact">
 <h2>Get in touch.</h2>
 <p>Questions about the project, or an opportunity to talk about? Write to me. Customer trades happen only on OKX P2P.</p>
-<div class="actions" style="margin-top:32px"><a class="btn btn-dark" {ext(LI)}>LinkedIn ↗</a><a class="btn btn-light" {ext(TG)}>Telegram ↗</a></div>
+<div class="actions" style="margin-top:32px"><a class="btn btn-dark" {ext(LI)}>LinkedIn ↗</a><a class="btn btn-light" {ext(TG['en'])}>Telegram ↗</a><a class="btn btn-light" {ext(IG['en'])}>Instagram ↗</a></div>
 </div></div></section>
 </main>
 '''
@@ -268,7 +269,7 @@ def home(lang):
 <section id="contact" class="section"><div class="wrap"><div class="contact">
 <h2>Є питання? Пишіть.</h2>
 <p>Усі угоди проходять лише на OKX P2P. Я ніколи не прошу оплатити поза платформою.</p>
-<div class="actions" style="margin-top:32px"><a class="btn btn-dark" {ext(OKX)}>Купити на OKX ↗</a><a class="btn btn-light" {ext(TG)}>Telegram ↗</a></div>
+<div class="actions" style="margin-top:32px"><a class="btn btn-dark" {ext(OKX)}>Купити на OKX ↗</a><a class="btn btn-light" {ext(TG['uk'])}>Telegram ↗</a><a class="btn btn-light" {ext(IG['uk'])}>Instagram ↗</a></div>
 </div></div></section>
 </main>
 '''
